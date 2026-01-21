@@ -34,6 +34,8 @@ The objective is to answer business-style questions related to employee roles, e
 
 ## Sample Output
 Output screenshots are included in the outputs folder for reference.
+<img width="514" height="259" alt="output 3" src="https://github.com/user-attachments/assets/21ec858f-d4ca-4382-b2ac-27f73c1ae792" />
+
 
 ## Author
 Pranali Pralhad Nanavare
