@@ -32,5 +32,8 @@ The objective is to answer business-style questions related to employee roles, e
 - Applying GROUP BY, ORDER BY, and WHERE clauses
 - Translating problem statements into SQL analysis
 
+## Sample Output
+Output screenshots are included in the outputs folder for reference.
+
 ## Author
 Pranali Pralhad Nanavare
